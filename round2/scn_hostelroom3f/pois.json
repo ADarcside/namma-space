@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "scene_id": "scn_hostelroom3f",
-  "updated_at": "2026-11-23T19:57:38Z",
+  "updated_at": "2026-12-09T19:33:04Z",
   "pois": [
     {
       "schema_version": 1,
@@ -18,7 +18,7 @@
       "position": {
         "x": -3.05,
         "y": 1.2,
-        "z": -1.0
+        "z": -1
       },
       "approach": {
         "x": -2.771,
@@ -36,7 +36,7 @@
         "Fresh air"
       ],
       "position": {
-        "x": 3.0,
+        "x": 3,
         "y": 1.6,
         "z": -0.25
       },
@@ -103,7 +103,7 @@
       ],
       "position": {
         "x": -0.3,
-        "y": 1.0,
+        "y": 1,
         "z": 1.15
       },
       "approach": {
@@ -123,7 +123,7 @@
       ],
       "position": {
         "x": 1.6,
-        "y": 1.0,
+        "y": 1,
         "z": 0.55
       },
       "approach": {
@@ -143,8 +143,8 @@
       ],
       "position": {
         "x": -1.5,
-        "y": 1.0,
-        "z": 1.0
+        "y": 1,
+        "z": 1
       },
       "approach": {
         "x": -1.521,
@@ -164,7 +164,7 @@
         "Storage"
       ],
       "position": {
-        "x": -1.0,
+        "x": -1,
         "y": 1.2,
         "z": -1.6
       },
@@ -194,6 +194,38 @@
         "x": 1.279,
         "z": -1.084
       }
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_qst7yffstf63",
+      "scene_id": "scn_hostelroom3f",
+      "name": "Mark 1A",
+      "category": "other",
+      "aliases": [
+        "test"
+      ],
+      "position": {
+        "x": -1.435,
+        "y": 1.2,
+        "z": -1.099
+      },
+      "yaw_deg": -377
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_yftehuk7uotm",
+      "scene_id": "scn_hostelroom3f",
+      "name": "Mark 1B",
+      "category": "other",
+      "aliases": [
+        "test"
+      ],
+      "position": {
+        "x": -1.522,
+        "y": 1.2,
+        "z": 0.338
+      },
+      "yaw_deg": -541
     }
   ]
 }
