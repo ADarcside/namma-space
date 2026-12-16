@@ -1,7 +1,20 @@
 {
   "schema_version": 1,
   "rooms": [
-    { "scene_id": "scn_hostelroomac", "name": "K-720", "kind": "Hostel room" },
-    { "scene_id": "scn_hostelroom3f", "name": "Room 3", "kind": "Hostel room" }
+    {
+      "scene_id": "scn_hostelroomac",
+      "name": "K-720",
+      "kind": "Hostel room"
+    },
+    {
+      "scene_id": "scn_hostelroom3f",
+      "name": "Room 3",
+      "kind": "Hostel room"
+    },
+    {
+      "scene_id": "scn_audlabvarnt2",
+      "name": "Auditorium",
+      "kind": "Auditorium"
+    }
   ]
 }

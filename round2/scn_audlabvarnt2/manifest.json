@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "scene_id": "scn_audlabvarnt2",
+  "space_id": "spc_audlabvarnt2",
+  "version": 1,
+  "created_at": "2026-12-16T18:19:24Z",
+  "job_id": "job_audlabvarnt2",
+  "assets": {
+    "full": "ast_audlabvarnfl",
+    "lite": "ast_audlabvarnlt",
+    "grid": "ast_audlabvarngd"
+  },
+  "asset_table": {
+    "ast_audlabvarnfl": {
+      "schema_version": 1,
+      "asset_id": "ast_audlabvarnfl",
+      "kind": "splat_full",
+      "format": "spz",
+      "uri": "full.spz",
+      "sha256": "f853c94c467b8accde2a9c780578c8edb609fe55406d4cf7ffb201c07c0ab6ed",
+      "bytes": 8341963,
+      "gaussians": 373548
+    },
+    "ast_audlabvarnlt": {
+      "schema_version": 1,
+      "asset_id": "ast_audlabvarnlt",
+      "kind": "splat_lite",
+      "format": "spz",
+      "uri": "lite.spz",
+      "sha256": "d5e226f12f7d6122cbca896dcb11b3cdc78765b8c40842859fc88721e02aa35e",
+      "bytes": 981840,
+      "gaussians": 44826
+    },
+    "ast_audlabvarngd": {
+      "schema_version": 1,
+      "asset_id": "ast_audlabvarngd",
+      "kind": "grid",
+      "format": "json",
+      "uri": "grid.json",
+      "sha256": "cd3d3419f82c8b0c3ce2716fd13df5bbfa5fbfc5c7499480a86e411da9d8229a",
+      "bytes": 304086
+    }
+  },
+  "transform": {
+    "world_from_splat": [
+      0.010501342864354089,
+      -0.023263651045535527,
+      -1.5954717967216177,
+      0.0,
+      -1.1403938907538909,
+      -1.1160674874072956,
+      0.008767398679081903,
+      0.0,
+      -1.1160525191608484,
+      1.1401902893326303,
+      -0.023970990432712606,
+      0.0,
+      0.8966164845234826,
+      1.9567465928980008,
+      3.288342394979467,
+      1.0
+    ],
+    "scale": 1.5956759476146867,
+    "method": "floor_ransac+tape_pair",
+    "residuals": {
+      "floor_rms_m": 0.0185,
+      "scale_check_error_pct": null
+    }
+  },
+  "start_pose": {
+    "x": 1.425,
+    "z": 4.475,
+    "yaw_deg": 0.0
+  },
+  "eye_height_m": 1.5,
+  "bounds": {
+    "minX": -4.6,
+    "maxX": 4.6,
+    "minZ": -6.8,
+    "maxZ": 8.9
+  }
+}
