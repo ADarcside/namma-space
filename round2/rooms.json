@@ -15,6 +15,11 @@
       "scene_id": "scn_audlabvarnt2",
       "name": "Auditorium",
       "kind": "Auditorium"
+    },
+    {
+      "scene_id": "scn_auditorfinal",
+      "name": "Auditorium final",
+      "kind": "Auditorium"
     }
   ]
 }
