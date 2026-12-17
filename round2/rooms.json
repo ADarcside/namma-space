@@ -35,6 +35,11 @@
       "scene_id": "scn_shjimcuroidk",
       "name": "Auditorium v6",
       "kind": "Auditorium"
+    },
+    {
+      "scene_id": "scn_shjimcuroidc",
+      "name": "Auditorium v6 clean",
+      "kind": "Auditorium"
     }
   ]
 }
