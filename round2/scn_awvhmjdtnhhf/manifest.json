@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "scene_id": "scn_awvhmjdtnhhf",
+  "space_id": "spc_wjygvpbdsquv",
+  "version": 1,
+  "created_at": "2026-12-17T02:43:07Z",
+  "job_id": "job_awvhmjdtnhhf",
+  "assets": {
+    "full": "ast_awvhmjdtnhfl",
+    "lite": "ast_awvhmjdtnhlt",
+    "grid": "ast_awvhmjdtnhgd",
+    "pois": "ast_awvhmjdtnhps"
+  },
+  "asset_table": {
+    "ast_awvhmjdtnhfl": {
+      "schema_version": 1,
+      "asset_id": "ast_awvhmjdtnhfl",
+      "kind": "splat_full",
+      "format": "spz",
+      "uri": "full.spz",
+      "sha256": "6d6515d29e4bae5a1c79534a0e89b71bc28fa505fbdbce1d87de8308746a858f",
+      "bytes": 10544371,
+      "gaussians": 478410
+    },
+    "ast_awvhmjdtnhlt": {
+      "schema_version": 1,
+      "asset_id": "ast_awvhmjdtnhlt",
+      "kind": "splat_lite",
+      "format": "spz",
+      "uri": "lite.spz",
+      "sha256": "59462af5960b25a522474fcdc3c60417b273d7e1b3bc0d7e535b2c4009b3552d",
+      "bytes": 1196326,
+      "gaussians": 57410
+    },
+    "ast_awvhmjdtnhgd": {
+      "schema_version": 1,
+      "asset_id": "ast_awvhmjdtnhgd",
+      "kind": "grid",
+      "format": "json",
+      "uri": "grid.json",
+      "sha256": "ade1bbc5845bd1f4603223e7073842275378abac75ea1a1b335565a4a3a31382",
+      "bytes": 605119
+    },
+    "ast_awvhmjdtnhps": {
+      "schema_version": 1,
+      "asset_id": "ast_awvhmjdtnhps",
+      "kind": "pois",
+      "format": "json",
+      "uri": "pois.json",
+      "sha256": "a3a4da8df640ec0d4e48bd45d000041f03095a9795df2320ccffb3ec9bec7459",
+      "bytes": 11527
+    }
+  },
+  "transform": {
+    "world_from_splat": [
+      -0.3646258183250411,
+      0.01445354685506333,
+      1.4392795938810925,
+      0.0,
+      1.3954390413675095,
+      -0.3604006218899415,
+      0.35713851001689784,
+      0.0,
+      0.352823661630765,
+      1.44034340644621,
+      0.07491980424966116,
+      0.0,
+      -3.683502924563294,
+      1.4825673304771616,
+      -0.3084361665076613,
+      1.0
+    ],
+    "scale": 1.4848187235378,
+    "method": "floor_ransac+tape_pair",
+    "residuals": {
+      "floor_rms_m": 0.0344,
+      "scale_check_error_pct": null
+    }
+  },
+  "start_pose": {
+    "x": -4.407,
+    "z": -0.32,
+    "yaw_deg": 0.0
+  },
+  "eye_height_m": 1.5,
+  "bounds": {
+    "minX": -12.032,
+    "maxX": 10.77,
+    "minZ": -4.995,
+    "maxZ": 7.858
+  }
+}

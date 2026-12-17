@@ -25,6 +25,11 @@
       "scene_id": "scn_corridor3fl2",
       "name": "Corridor",
       "kind": "Corridor"
+    },
+    {
+      "scene_id": "scn_awvhmjdtnhhf",
+      "name": "Corridor v2",
+      "kind": "Corridor"
     }
   ]
 }

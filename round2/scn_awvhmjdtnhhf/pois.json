@@ -1,0 +1,515 @@
+{
+  "schema_version": 1,
+  "scene_id": "scn_awvhmjdtnhhf",
+  "updated_at": "2026-12-17T02:43:34Z",
+  "pois": [
+    {
+      "schema_version": 1,
+      "poi_id": "poi_3cl5pztbzcyk",
+      "scene_id": "scn_awvhmjdtnhhf",
+      "name": "Auditorium door",
+      "category": "exit",
+      "aliases": [
+        "Auditorium",
+        "Auditorium door 1",
+        "Main auditorium door",
+        "Hall door",
+        "Auditorium entrance",
+        "Hall entrance"
+      ],
+      "description": "Main wooden door to the auditorium, at the top of the granite steps",
+      "position": {
+        "x": -4.867,
+        "y": 1.787,
+        "z": 6.647
+      },
+      "approach": {
+        "x": -3.757,
+        "z": 5.18
+      }
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_zgrgaehzbvhc",
+      "scene_id": "scn_awvhmjdtnhhf",
+      "name": "Auditorium steps",
+      "category": "facility",
+      "aliases": [
+        "Steps to auditorium",
+        "Hall steps",
+        "Granite steps"
+      ],
+      "description": "Granite steps up to the main auditorium door",
+      "position": {
+        "x": -4.368,
+        "y": 0.288,
+        "z": 5.059
+      },
+      "approach": {
+        "x": -4.107,
+        "z": 4.83
+      }
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_fqr4dwt4mnnu",
+      "scene_id": "scn_awvhmjdtnhhf",
+      "name": "Second auditorium door",
+      "category": "exit",
+      "aliases": [
+        "Auditorium door 2",
+        "Other auditorium door",
+        "Hall door 2",
+        "Opening"
+      ],
+      "description": "Second door to the auditorium, at the top of the steps near the railing. Only its front was filmed",
+      "position": {
+        "x": -11.643,
+        "y": 1.683,
+        "z": 4.497
+      },
+      "approach": {
+        "x": -10.357,
+        "z": 1.68
+      }
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_eeofmdyxdyqz",
+      "scene_id": "scn_awvhmjdtnhhf",
+      "name": "Side corridor opening",
+      "category": "exit",
+      "aliases": [
+        "Side alley",
+        "Alley",
+        "Passage",
+        "Opening"
+      ],
+      "description": "Side corridor leading off the lobby. Only its front was filmed",
+      "position": {
+        "x": -1.223,
+        "y": 1.0,
+        "z": 6.157
+      },
+      "approach": {
+        "x": -1.207,
+        "z": 6.18
+      }
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_ie3p7u6adiwh",
+      "scene_id": "scn_awvhmjdtnhhf",
+      "name": "Lobby room door",
+      "category": "facility",
+      "aliases": [
+        "Wooden door",
+        "Room door"
+      ],
+      "description": "Wooden door with a small window, beside the fire extinguisher",
+      "position": {
+        "x": -0.617,
+        "y": 1.286,
+        "z": 5.283
+      },
+      "approach": {
+        "x": -0.607,
+        "z": 5.28
+      }
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_vsiv42fd5q3a",
+      "scene_id": "scn_awvhmjdtnhhf",
+      "name": "Lift left",
+      "category": "facility",
+      "aliases": [
+        "Lift 1",
+        "Elevator 1",
+        "Left elevator",
+        "Lift"
+      ],
+      "description": "Lift on the left when facing the lift wall",
+      "position": {
+        "x": -0.956,
+        "y": 1.58,
+        "z": -5.407
+      },
+      "approach": {
+        "x": -1.357,
+        "z": -3.57
+      }
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_tyuurdudcaon",
+      "scene_id": "scn_awvhmjdtnhhf",
+      "name": "Lift right",
+      "category": "facility",
+      "aliases": [
+        "Lift 2",
+        "Elevator 2",
+        "Right elevator"
+      ],
+      "description": "Lift on the right when facing the lift wall",
+      "position": {
+        "x": 1.18,
+        "y": 1.262,
+        "z": -4.557
+      },
+      "approach": {
+        "x": 1.093,
+        "z": -3.52
+      }
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_tjnymvh2win6",
+      "scene_id": "scn_awvhmjdtnhhf",
+      "name": "Shaft door",
+      "category": "utility",
+      "aliases": [
+        "Service shaft",
+        "Pipe shaft"
+      ],
+      "description": "White double door with narrow glass panels, beside the fire hose cabinet",
+      "position": {
+        "x": -4.253,
+        "y": 1.131,
+        "z": -5.244
+      },
+      "approach": {
+        "x": -4.207,
+        "z": -4.52
+      }
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_vho3a5dtua7i",
+      "scene_id": "scn_awvhmjdtnhhf",
+      "name": "Staircase",
+      "category": "exit",
+      "aliases": [
+        "Stairs",
+        "Staircase door",
+        "Emergency stairs",
+        "Fire exit",
+        "Emergency exit"
+      ],
+      "description": "White push-bar door to the staircase",
+      "position": {
+        "x": -3.308,
+        "y": 1.035,
+        "z": -4.776
+      },
+      "approach": {
+        "x": -3.257,
+        "z": -4.27
+      }
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_tldvds7nvcvv",
+      "scene_id": "scn_awvhmjdtnhhf",
+      "name": "Fire hose cabinet",
+      "category": "utility",
+      "aliases": [
+        "Hose cabinet",
+        "Fire hose"
+      ],
+      "description": "Red fire hose cabinet",
+      "position": {
+        "x": -5.452,
+        "y": 1.192,
+        "z": -5.256
+      },
+      "approach": {
+        "x": -5.157,
+        "z": -4.47
+      }
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_zpjiwfiskqma",
+      "scene_id": "scn_awvhmjdtnhhf",
+      "name": "Evacuation plan",
+      "category": "other",
+      "aliases": [
+        "Floor plan",
+        "Emergency map"
+      ],
+      "description": "Emergency evacuation plan for the third floor",
+      "position": {
+        "x": 1.633,
+        "y": 1.684,
+        "z": -2.541
+      },
+      "approach": {
+        "x": 1.593,
+        "z": -2.22
+      }
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_gr2r6kwpwvid",
+      "scene_id": "scn_awvhmjdtnhhf",
+      "name": "Third floor sign",
+      "category": "facility",
+      "aliases": [
+        "Floor 3",
+        "Level 3",
+        "3"
+      ],
+      "description": "Green floor number sign",
+      "position": {
+        "x": 1.436,
+        "y": 1.661,
+        "z": -2.758
+      },
+      "approach": {
+        "x": 1.243,
+        "z": -2.97
+      }
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_d2bbhrr34kfk",
+      "scene_id": "scn_awvhmjdtnhhf",
+      "name": "Gents toilet",
+      "category": "facility",
+      "aliases": [
+        "Toilet",
+        "Men toilet",
+        "Washroom",
+        "Restroom",
+        "Mens restroom"
+      ],
+      "description": "Gents toilet door",
+      "position": {
+        "x": 4.125,
+        "y": 1.696,
+        "z": -1.773
+      },
+      "approach": {
+        "x": 3.993,
+        "z": -1.47
+      }
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_jy2si3fc7gov",
+      "scene_id": "scn_awvhmjdtnhhf",
+      "name": "Ladies toilet",
+      "category": "facility",
+      "aliases": [
+        "Toilet",
+        "Women toilet",
+        "Washroom",
+        "Restroom",
+        "Womens restroom"
+      ],
+      "description": "Ladies toilet door",
+      "position": {
+        "x": 7.073,
+        "y": 1.716,
+        "z": -0.55
+      },
+      "approach": {
+        "x": 6.993,
+        "z": -0.27
+      }
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_i4fra5e3roai",
+      "scene_id": "scn_awvhmjdtnhhf",
+      "name": "Accessible toilet",
+      "category": "facility",
+      "aliases": [
+        "Toilet",
+        "Wheelchair toilet",
+        "Disabled toilet",
+        "Washroom"
+      ],
+      "description": "Toilet with the wheelchair sign",
+      "position": {
+        "x": 5.841,
+        "y": 1.709,
+        "z": -1.005
+      },
+      "approach": {
+        "x": 5.743,
+        "z": -0.67
+      }
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_c33irjmyucpi",
+      "scene_id": "scn_awvhmjdtnhhf",
+      "name": "Fire extinguisher toilets",
+      "category": "utility",
+      "aliases": [
+        "Extinguisher"
+      ],
+      "description": "Red extinguisher between the toilet doors",
+      "position": {
+        "x": 4.859,
+        "y": 1.134,
+        "z": -1.109
+      },
+      "approach": {
+        "x": 4.943,
+        "z": -0.87
+      }
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_vwmllvle72sa",
+      "scene_id": "scn_awvhmjdtnhhf",
+      "name": "Fire extinguisher lobby",
+      "category": "utility",
+      "aliases": [
+        "Extinguisher"
+      ],
+      "description": "Red extinguisher beside a wooden door",
+      "position": {
+        "x": -0.194,
+        "y": 1.128,
+        "z": 4.773
+      },
+      "approach": {
+        "x": -0.407,
+        "z": 4.58
+      }
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_oogu2tppuq6h",
+      "scene_id": "scn_awvhmjdtnhhf",
+      "name": "Waste bins",
+      "category": "item",
+      "aliases": [
+        "Bins",
+        "Dustbin",
+        "Recycling",
+        "Trash"
+      ],
+      "description": "Dry, wet and hazardous waste bins",
+      "position": {
+        "x": 1.1,
+        "y": 0.443,
+        "z": 0.124
+      },
+      "approach": {
+        "x": 0.893,
+        "z": -0.02
+      }
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_3qwlkpy5xt2d",
+      "scene_id": "scn_awvhmjdtnhhf",
+      "name": "Curved counter",
+      "category": "facility",
+      "aliases": [
+        "Blue counter",
+        "Reception counter"
+      ],
+      "description": "Curved blue counter with a dark stone top",
+      "position": {
+        "x": -8.248,
+        "y": 0.758,
+        "z": 2.756
+      },
+      "approach": {
+        "x": -8.557,
+        "z": 1.98
+      }
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_ozwp7ajkhk6w",
+      "scene_id": "scn_awvhmjdtnhhf",
+      "name": "Island counter",
+      "category": "facility",
+      "aliases": [
+        "Blue counter",
+        "Centre counter",
+        "Reception"
+      ],
+      "description": "Blue counter in the middle of the lobby",
+      "position": {
+        "x": -5.396,
+        "y": 0.853,
+        "z": 0.68
+      },
+      "approach": {
+        "x": -5.207,
+        "z": 0.28
+      }
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_ru5bihwmn4fz",
+      "scene_id": "scn_awvhmjdtnhhf",
+      "name": "Network cabinet",
+      "category": "utility",
+      "aliases": [
+        "Server rack",
+        "Network rack"
+      ],
+      "description": "Wall-mounted network cabinets",
+      "position": {
+        "x": 3.899,
+        "y": 1.97,
+        "z": 0.842
+      },
+      "approach": {
+        "x": 3.893,
+        "z": 0.83
+      }
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_mtx6z26xvcrr",
+      "scene_id": "scn_awvhmjdtnhhf",
+      "name": "Electrical panel",
+      "category": "utility",
+      "aliases": [
+        "Electrical box",
+        "Panel"
+      ],
+      "description": "Grey electrical box on the corridor wall",
+      "position": {
+        "x": 9.017,
+        "y": 1.793,
+        "z": 0.658
+      },
+      "approach": {
+        "x": 8.993,
+        "z": 0.68
+      }
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_57yphz5buhu6",
+      "scene_id": "scn_awvhmjdtnhhf",
+      "name": "Corridor window",
+      "category": "facility",
+      "aliases": [
+        "End of corridor",
+        "Window"
+      ],
+      "description": "Window at the end of the toilet corridor",
+      "position": {
+        "x": 9.572,
+        "y": 1.207,
+        "z": 1.765
+      },
+      "approach": {
+        "x": 9.293,
+        "z": 1.58
+      }
+    }
+  ]
+}
