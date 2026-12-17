@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "scene_id": "scn_corridor3fl2",
+  "space_id": "spc_corridor3fl2",
+  "version": 1,
+  "created_at": "2026-12-17T01:49:17Z",
+  "job_id": "job_corridor3fl2",
+  "assets": {
+    "full": "ast_corridor3ffl",
+    "lite": "ast_corridor3flt",
+    "grid": "ast_corridor3fgd"
+  },
+  "asset_table": {
+    "ast_corridor3ffl": {
+      "schema_version": 1,
+      "asset_id": "ast_corridor3ffl",
+      "kind": "splat_full",
+      "format": "spz",
+      "uri": "full.spz",
+      "sha256": "0527ecab04ce6c6a8c24c4766749d3466251efa091c62cb27640bf47eff72ccc",
+      "bytes": 9941445,
+      "gaussians": 468455
+    },
+    "ast_corridor3flt": {
+      "schema_version": 1,
+      "asset_id": "ast_corridor3flt",
+      "kind": "splat_lite",
+      "format": "spz",
+      "uri": "lite.spz",
+      "sha256": "f6465d890ed6a11523bae67682e547c7c44cffe6a837fcce730c61b9cb1e73bd",
+      "bytes": 1101991,
+      "gaussians": 56215
+    },
+    "ast_corridor3fgd": {
+      "schema_version": 1,
+      "asset_id": "ast_corridor3fgd",
+      "kind": "grid",
+      "format": "json",
+      "uri": "grid.json",
+      "sha256": "6ca0ce08e0056323b9820c8c44313c3de18a3cc1eae6bc9ef377be1527c48435",
+      "bytes": 664354
+    }
+  },
+  "transform": {
+    "world_from_splat": [
+      0.6750455513256896,
+      -0.03627285320657597,
+      1.7585537839287524,
+      0.0,
+      1.7515601126341391,
+      -0.15836172624256173,
+      -0.6756273845138607,
+      0.0,
+      0.16082382497304332,
+      1.876997461638191,
+      -0.023018547723733667,
+      0.0,
+      -0.9127909693766155,
+      1.573142987060858,
+      0.7259187454703272,
+      1.0
+    ],
+    "scale": 1.884015293784656,
+    "method": "floor_ransac+tape_pair",
+    "residuals": {
+      "floor_rms_m": 0.0077,
+      "scale_check_error_pct": null
+    }
+  },
+  "start_pose": {
+    "x": 0.975,
+    "z": 0.675,
+    "yaw_deg": 0.0
+  },
+  "eye_height_m": 1.5,
+  "bounds": {
+    "minX": -12.35,
+    "maxX": 9.6,
+    "minZ": -8.2,
+    "maxZ": 6.6
+  }
+}

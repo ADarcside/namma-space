@@ -20,6 +20,11 @@
       "scene_id": "scn_auditorfinal",
       "name": "Auditorium final",
       "kind": "Auditorium"
+    },
+    {
+      "scene_id": "scn_corridor3fl2",
+      "name": "Corridor",
+      "kind": "Corridor"
     }
   ]
 }
