@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "scene_id": "scn_shjimcuroidc",
-  "updated_at": "2026-12-16T00:52:49Z",
+  "updated_at": "2026-12-17T11:00:54Z",
   "pois": [
     {
       "schema_version": 1,
@@ -59,22 +59,13 @@
       "schema_version": 1,
       "poi_id": "poi_rtusa45v442t",
       "scene_id": "scn_shjimcuroidc",
-      "name": "Stage TV monitor",
-      "category": "item",
-      "aliases": [
-        "Confidence monitor",
-        "TV",
-        "Display"
-      ],
+      "name": "Mark 1A",
+      "category": "other",
       "description": "Display on a wheeled stand in front of the stage, facing the speakers",
       "position": {
-        "x": 0,
+        "x": 2.807,
         "y": 1.2,
-        "z": -0.55
-      },
-      "approach": {
-        "x": -0.025,
-        "z": -0.225
+        "z": -0.012
       }
     },
     {
@@ -109,7 +100,7 @@
       "description": "Door with a green Fire Exit sign, front left when facing the stage",
       "position": {
         "x": -4.6,
-        "y": 2.0,
+        "y": 2,
         "z": -0.5
       }
     },
@@ -274,7 +265,7 @@
       ],
       "description": "Stepped aisle on the left when facing the stage",
       "position": {
-        "x": -4.0,
+        "x": -4,
         "y": 1.68,
         "z": 4.3
       }
@@ -290,7 +281,7 @@
       ],
       "description": "Stepped aisle on the right when facing the stage",
       "position": {
-        "x": 4.0,
+        "x": 4,
         "y": 1.68,
         "z": 4.3
       }
@@ -3005,7 +2996,7 @@
         "Row 8 Seat 9"
       ],
       "position": {
-        "x": 2.0,
+        "x": 2,
         "y": 2.05,
         "z": 7.85
       },
