@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "scene_id": "scn_shjimcuroidc",
-  "updated_at": "2026-12-17T11:05:56Z",
+  "updated_at": "2026-12-17T11:11:39Z",
   "pois": [
     {
       "schema_version": 1,
@@ -59,7 +59,7 @@
       "schema_version": 1,
       "poi_id": "poi_rtusa45v442t",
       "scene_id": "scn_shjimcuroidc",
-      "name": "Stage TV monitor",
+      "name": "Mark 1B",
       "category": "item",
       "aliases": [
         "Confidence monitor",
@@ -68,13 +68,9 @@
       ],
       "description": "Display on a wheeled stand in front of the stage, facing the speakers",
       "position": {
-        "x": 0,
+        "x": -2.865,
         "y": 1.2,
-        "z": -0.55
-      },
-      "approach": {
-        "x": -0.025,
-        "z": -0.225
+        "z": -0.019
       }
     },
     {
@@ -303,9 +299,9 @@
       "category": "other",
       "description": "Flat floor between the stage and the first row",
       "position": {
-        "x": 2.846,
+        "x": 3.164,
         "y": 1.2,
-        "z": 0.127
+        "z": 0.08
       }
     },
     {
