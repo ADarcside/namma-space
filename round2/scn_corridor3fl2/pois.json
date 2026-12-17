@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "scene_id": "scn_corridor3fl2",
-  "updated_at": "2026-12-17T02:16:21Z",
+  "updated_at": "2026-12-17T02:24:01Z",
   "pois": [
     {
       "schema_version": 1,
@@ -67,6 +67,156 @@
         "z": -3.413
       },
       "yaw_deg": -231
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_xup66ulxr4ee",
+      "scene_id": "scn_corridor3fl2",
+      "name": "TRASH CAN",
+      "category": "utility",
+      "aliases": [
+        "TRASH",
+        "GARBAGE"
+      ],
+      "position": {
+        "x": -3.613,
+        "y": 1.2,
+        "z": 1.381
+      },
+      "yaw_deg": -542
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_pcxmgenatut3",
+      "scene_id": "scn_corridor3fl2",
+      "name": "LIFT 1",
+      "category": "furniture",
+      "aliases": [
+        "UP",
+        "DOWN"
+      ],
+      "position": {
+        "x": 0.815,
+        "y": 1.2,
+        "z": 6.044
+      },
+      "yaw_deg": -523
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_e5x6xattwsvu",
+      "scene_id": "scn_corridor3fl2",
+      "name": "LIFT 2",
+      "category": "furniture",
+      "aliases": [
+        "UP",
+        "DOWN"
+      ],
+      "position": {
+        "x": -1.476,
+        "y": 1.2,
+        "z": 6.177
+      },
+      "yaw_deg": -544
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_bku7leoqsbaj",
+      "scene_id": "scn_corridor3fl2",
+      "name": "AUDITORIUM ENTRANCE",
+      "category": "facility",
+      "aliases": [
+        "BACK HALL ENTRANCE",
+        "ENTRANCE"
+      ],
+      "position": {
+        "x": -0.411,
+        "y": 1.2,
+        "z": -7.999
+      },
+      "yaw_deg": -729
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_u6k7iynu3vjx",
+      "scene_id": "scn_corridor3fl2",
+      "name": "WOMEN'S WASHEROOM",
+      "category": "utility",
+      "aliases": [
+        "WASHEROOM"
+      ],
+      "position": {
+        "x": -8.743,
+        "y": 1.2,
+        "z": 4
+      },
+      "yaw_deg": -882
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_sxlvorbtf3qf",
+      "scene_id": "scn_corridor3fl2",
+      "name": "SPECIALLY ABLED'S WASHEROOM",
+      "category": "utility",
+      "aliases": [
+        "WASHEROOM"
+      ],
+      "position": {
+        "x": -7.19,
+        "y": 1.2,
+        "z": 4.063
+      },
+      "yaw_deg": -913
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_om4h6ndznmrw",
+      "scene_id": "scn_corridor3fl2",
+      "name": "MEN'S WASHEROOM",
+      "category": "utility",
+      "aliases": [
+        "WASHEROOM"
+      ],
+      "position": {
+        "x": -5.486,
+        "y": 1.2,
+        "z": 4.025
+      },
+      "yaw_deg": -911
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_2h3lkkts35ir",
+      "scene_id": "scn_corridor3fl2",
+      "name": "FIRE EXTINGUISHER",
+      "category": "utility",
+      "aliases": [
+        "EMERGENCY",
+        "FIRE"
+      ],
+      "position": {
+        "x": -3.704,
+        "y": 1.2,
+        "z": -3.906
+      },
+      "yaw_deg": -960
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_dfzh7ewdh2qj",
+      "scene_id": "scn_corridor3fl2",
+      "name": "EMERGENCY EXIT",
+      "category": "facility",
+      "aliases": [
+        "EMERGENCY",
+        "STAIRS"
+      ],
+      "position": {
+        "x": 2.983,
+        "y": 1.2,
+        "z": 4.048
+      },
+      "yaw_deg": -884
     }
   ]
 }
