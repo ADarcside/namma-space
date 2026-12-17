@@ -30,6 +30,11 @@
       "scene_id": "scn_awvhmjdtnhhf",
       "name": "Corridor v2",
       "kind": "Corridor"
+    },
+    {
+      "scene_id": "scn_shjimcuroidk",
+      "name": "Auditorium v6",
+      "kind": "Auditorium"
     }
   ]
 }

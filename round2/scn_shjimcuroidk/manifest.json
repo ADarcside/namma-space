@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "scene_id": "scn_shjimcuroidk",
+  "space_id": "spc_j74khvfptxab",
+  "version": 1,
+  "created_at": "2026-12-17T03:12:40Z",
+  "job_id": "job_shjimcuroidk",
+  "assets": {
+    "full": "ast_shjimcuroifl",
+    "lite": "ast_shjimcuroilt",
+    "grid": "ast_shjimcuroigd",
+    "pois": "ast_shjimcuroips"
+  },
+  "asset_table": {
+    "ast_shjimcuroifl": {
+      "schema_version": 1,
+      "asset_id": "ast_shjimcuroifl",
+      "kind": "splat_full",
+      "format": "spz",
+      "uri": "full.spz",
+      "sha256": "3d0236759265d7c35220c337b859e8f63cfe33e2448768f2aca329c7e2bfd55c",
+      "bytes": 18992910,
+      "gaussians": 888013
+    },
+    "ast_shjimcuroilt": {
+      "schema_version": 1,
+      "asset_id": "ast_shjimcuroilt",
+      "kind": "splat_lite",
+      "format": "spz",
+      "uri": "lite.spz",
+      "sha256": "ac59f64ed8726faa6ceaa5e69ad5a53d1ed317ec9e8c710965ef8c1af87ad444",
+      "bytes": 2146715,
+      "gaussians": 106562
+    },
+    "ast_shjimcuroigd": {
+      "schema_version": 1,
+      "asset_id": "ast_shjimcuroigd",
+      "kind": "grid",
+      "format": "json",
+      "uri": "grid.json",
+      "sha256": "4c4dcfc14fd9e92bd111ba89ec77c71f3fc331536b1311a96052023d6fc23d85",
+      "bytes": 463946
+    },
+    "ast_shjimcuroips": {
+      "schema_version": 1,
+      "asset_id": "ast_shjimcuroips",
+      "kind": "pois",
+      "format": "json",
+      "uri": "pois.json",
+      "sha256": "6e9a67f4a144b87225d1eb0a2b134877e90fa091d59f88de4e938a9ef86c98aa",
+      "bytes": 67847
+    }
+  },
+  "transform": {
+    "world_from_splat": [
+      0.010501342864354089,
+      -0.023263651045535527,
+      -1.5954717967216177,
+      0.0,
+      -1.1403938907538909,
+      -1.1160674874072956,
+      0.008767398679081903,
+      0.0,
+      -1.1160525191608484,
+      1.1401902893326303,
+      -0.023970990432712606,
+      0.0,
+      0.8966164845234826,
+      1.9567465928980008,
+      3.288342394979467,
+      1.0
+    ],
+    "scale": 1.5956759476146867,
+    "method": "floor_ransac+tape_pair",
+    "residuals": {
+      "floor_rms_m": 0.0055,
+      "scale_check_error_pct": null
+    }
+  },
+  "start_pose": {
+    "x": 3.925,
+    "z": 1.925,
+    "yaw_deg": 0.0
+  },
+  "eye_height_m": 2.0,
+  "bounds": {
+    "minX": -4.6,
+    "maxX": 4.6,
+    "minZ": -6.8,
+    "maxZ": 8.9
+  }
+}
