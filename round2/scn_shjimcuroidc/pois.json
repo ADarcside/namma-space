@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "scene_id": "scn_shjimcuroidc",
-  "updated_at": "2026-12-17T11:00:54Z",
+  "updated_at": "2026-12-17T11:05:56Z",
   "pois": [
     {
       "schema_version": 1,
@@ -59,13 +59,22 @@
       "schema_version": 1,
       "poi_id": "poi_rtusa45v442t",
       "scene_id": "scn_shjimcuroidc",
-      "name": "Mark 1A",
-      "category": "other",
+      "name": "Stage TV monitor",
+      "category": "item",
+      "aliases": [
+        "Confidence monitor",
+        "TV",
+        "Display"
+      ],
       "description": "Display on a wheeled stand in front of the stage, facing the speakers",
       "position": {
-        "x": 2.807,
+        "x": 0,
         "y": 1.2,
-        "z": -0.012
+        "z": -0.55
+      },
+      "approach": {
+        "x": -0.025,
+        "z": -0.225
       }
     },
     {
@@ -290,17 +299,13 @@
       "schema_version": 1,
       "poi_id": "poi_olytcme4b6sm",
       "scene_id": "scn_shjimcuroidc",
-      "name": "Front strip",
+      "name": "Mark 1A",
       "category": "other",
-      "aliases": [
-        "Front row walkway",
-        "Front walkway"
-      ],
       "description": "Flat floor between the stage and the first row",
       "position": {
-        "x": 1.5,
+        "x": 2.846,
         "y": 1.2,
-        "z": 0.15
+        "z": 0.127
       }
     },
     {
