@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "scene_id": "scn_corridor3fl2",
+  "updated_at": "2026-12-17T02:16:21Z",
+  "pois": [
+    {
+      "schema_version": 1,
+      "poi_id": "poi_ljd7vafuz6c4",
+      "scene_id": "scn_corridor3fl2",
+      "name": "human",
+      "category": "other",
+      "aliases": [
+        "living"
+      ],
+      "position": {
+        "x": 2.042,
+        "y": 1.2,
+        "z": -2.069
+      },
+      "yaw_deg": -29
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_juae4bm7a6kg",
+      "scene_id": "scn_corridor3fl2",
+      "name": "GLASS WINDOW PANEL 1",
+      "category": "furniture",
+      "aliases": [
+        "WINDOW"
+      ],
+      "position": {
+        "x": 9.104,
+        "y": 1.2,
+        "z": -1.69
+      },
+      "yaw_deg": -463
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_gtlvz5y7ewmn",
+      "scene_id": "scn_corridor3fl2",
+      "name": "GLASS WINDOW PANEL 2",
+      "category": "furniture",
+      "aliases": [
+        "WINDOW"
+      ],
+      "position": {
+        "x": 7.205,
+        "y": 1.2,
+        "z": 2.829
+      },
+      "yaw_deg": -466
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_jqbk36jfbtfq",
+      "scene_id": "scn_corridor3fl2",
+      "name": "COUNTER",
+      "category": "furniture",
+      "aliases": [
+        "BLUE",
+        "REGISTATION"
+      ],
+      "position": {
+        "x": 3.467,
+        "y": 1.2,
+        "z": -3.413
+      },
+      "yaw_deg": -231
+    }
+  ]
+}
