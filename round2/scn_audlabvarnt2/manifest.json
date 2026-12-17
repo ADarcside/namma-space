@@ -8,7 +8,8 @@
   "assets": {
     "full": "ast_audlabvarnfl",
     "lite": "ast_audlabvarnlt",
-    "grid": "ast_audlabvarngd"
+    "grid": "ast_audlabvarngd",
+    "pois": "ast_audlabvarnps"
   },
   "asset_table": {
     "ast_audlabvarnfl": {
@@ -39,6 +40,15 @@
       "uri": "grid.json",
       "sha256": "cd3d3419f82c8b0c3ce2716fd13df5bbfa5fbfc5c7499480a86e411da9d8229a",
       "bytes": 304086
+    },
+    "ast_audlabvarnps": {
+      "schema_version": 1,
+      "asset_id": "ast_audlabvarnps",
+      "kind": "pois",
+      "format": "json",
+      "uri": "pois.json",
+      "sha256": "f9ef3d9f2bd6874beec2b87005f38c76b6a8cd2662896c51a35835590fa4263e",
+      "bytes": 56790
     }
   },
   "transform": {
