@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "scene_id": "scn_awvhmjdtnhhf",
-  "updated_at": "2026-12-17T02:43:34Z",
+  "updated_at": "2026-12-17T03:07:09Z",
   "pois": [
     {
       "schema_version": 1,
@@ -88,7 +88,7 @@
       "description": "Side corridor leading off the lobby. Only its front was filmed",
       "position": {
         "x": -1.223,
-        "y": 1.0,
+        "y": 1,
         "z": 6.157
       },
       "approach": {
@@ -510,6 +510,38 @@
         "x": 9.293,
         "z": 1.58
       }
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_2x6d2h4zm3de",
+      "scene_id": "scn_awvhmjdtnhhf",
+      "name": "GLASS WINDOW 1",
+      "category": "furniture",
+      "aliases": [
+        "WINDOW"
+      ],
+      "position": {
+        "x": -10.461,
+        "y": 1.2,
+        "z": -2.492
+      },
+      "yaw_deg": -647
+    },
+    {
+      "schema_version": 1,
+      "poi_id": "poi_n5xtuivhimq6",
+      "scene_id": "scn_awvhmjdtnhhf",
+      "name": "GLASS WINDOW 2",
+      "category": "furniture",
+      "aliases": [
+        "WINDOW"
+      ],
+      "position": {
+        "x": -7.481,
+        "y": 1.2,
+        "z": -4.774
+      },
+      "yaw_deg": -693
     }
   ]
 }
