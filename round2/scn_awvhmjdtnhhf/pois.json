@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "scene_id": "scn_awvhmjdtnhhf",
-  "updated_at": "2026-12-17T03:07:09Z",
+  "updated_at": "2026-12-17T03:09:13Z",
   "pois": [
     {
       "schema_version": 1,
@@ -513,7 +513,7 @@
     },
     {
       "schema_version": 1,
-      "poi_id": "poi_2x6d2h4zm3de",
+      "poi_id": "poi_zteskdl6jqw2",
       "scene_id": "scn_awvhmjdtnhhf",
       "name": "GLASS WINDOW 1",
       "category": "furniture",
@@ -521,15 +521,15 @@
         "WINDOW"
       ],
       "position": {
-        "x": -10.461,
+        "x": -10.281,
         "y": 1.2,
-        "z": -2.492
+        "z": -2.058
       },
-      "yaw_deg": -647
+      "yaw_deg": 82
     },
     {
       "schema_version": 1,
-      "poi_id": "poi_n5xtuivhimq6",
+      "poi_id": "poi_jxjblmao3xsu",
       "scene_id": "scn_awvhmjdtnhhf",
       "name": "GLASS WINDOW 2",
       "category": "furniture",
@@ -537,11 +537,11 @@
         "WINDOW"
       ],
       "position": {
-        "x": -7.481,
+        "x": -7.183,
         "y": 1.2,
-        "z": -4.774
+        "z": -4.709
       },
-      "yaw_deg": -693
+      "yaw_deg": 46
     }
   ]
 }

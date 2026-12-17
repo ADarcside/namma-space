@@ -47,8 +47,8 @@
       "kind": "pois",
       "format": "json",
       "uri": "pois.json",
-      "sha256": "c0c4d45b7c1b549d886946c08dd4fa8dc059a87abddc248d444e6a427bd6ccdf",
-      "bytes": 12190
+      "sha256": "6911fe26c0bd66d486c92f80374d6af9e7d5599b5a54ac4b327c33ffcadaf445",
+      "bytes": 12186
     }
   },
   "transform": {
