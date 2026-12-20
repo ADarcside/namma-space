@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "scene_id": "scn_hallv7plain0",
+  "scene_id": "scn_hallsevplain",
   "space_id": "spc_j74khvfptxab",
   "version": 1,
   "created_at": "2026-12-19T16:47:24Z",
-  "job_id": "job_hallv7plain0",
+  "job_id": "job_hallsevplain",
   "assets": {
     "full": "ast_shjimcuroifl",
     "lite": "ast_shjimcuroilt",
@@ -47,7 +47,7 @@
       "kind": "pois",
       "format": "json",
       "uri": "pois.json",
-      "sha256": "656efb6e2cf05264a40c3dc58a4919d96e95eb41b4c7b5a44241e5d18951240e",
+      "sha256": "bc693b90fa6932e43dabaca2e1fc6c31f4b4c7952b5e74e938016e47565c5fb5",
       "bytes": 67846
     }
   },

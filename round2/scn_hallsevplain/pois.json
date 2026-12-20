@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "scene_id": "scn_hallv7plain0",
+  "scene_id": "scn_hallsevplain",
   "updated_at": "2026-12-16T00:52:49Z",
   "pois": [
     {
       "schema_version": 1,
       "poi_id": "poi_4jizik4dxdly",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Stage",
       "category": "facility",
       "aliases": [
@@ -23,7 +23,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_5qzf6hmxrhpm",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Stage risers",
       "category": "facility",
       "aliases": [
@@ -40,7 +40,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_daerwzimbk34",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Screen",
       "category": "facility",
       "aliases": [
@@ -58,7 +58,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_rtusa45v442t",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Stage TV monitor",
       "category": "item",
       "aliases": [
@@ -80,7 +80,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_p4ij6h72rkin",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Stage steps",
       "category": "facility",
       "aliases": [
@@ -97,7 +97,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_dgbif2ntole4",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Side exit",
       "category": "exit",
       "aliases": [
@@ -116,7 +116,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_lyrkphtnivbh",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Stage door",
       "category": "exit",
       "aliases": [
@@ -133,7 +133,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_lnyyl2krutsj",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Back door left",
       "category": "exit",
       "aliases": [
@@ -152,7 +152,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_x34ycv3dzy4q",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Back door right",
       "category": "exit",
       "aliases": [
@@ -171,7 +171,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_kljkm4iy3c4x",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Control room window",
       "category": "facility",
       "aliases": [
@@ -194,7 +194,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_cesooucmlbps",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Fire extinguisher left",
       "category": "utility",
       "aliases": [
@@ -214,7 +214,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_bdtr7y34su2w",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Fire extinguisher right",
       "category": "utility",
       "aliases": [
@@ -234,7 +234,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_n3bolez6mq2p",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Fire extinguisher stage left",
       "category": "utility",
       "aliases": [
@@ -250,7 +250,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_s7zygw6sppps",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Fire extinguisher stage right",
       "category": "utility",
       "aliases": [
@@ -266,7 +266,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_tluaqgl7zhjc",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Left aisle",
       "category": "other",
       "aliases": [
@@ -282,7 +282,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_2q4t3rnhkfey",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Right aisle",
       "category": "other",
       "aliases": [
@@ -298,7 +298,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_olytcme4b6sm",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Front strip",
       "category": "other",
       "aliases": [
@@ -315,7 +315,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_miismrh2e5w5",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Back walkway",
       "category": "other",
       "aliases": [
@@ -331,7 +331,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_qljx46dnfgip",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row A Seat 1",
       "category": "furniture",
       "aliases": [
@@ -358,7 +358,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_qs4vze4vh4cj",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row A Seat 2",
       "category": "furniture",
       "aliases": [
@@ -385,7 +385,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_uwjj4paopbaq",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row A Seat 3",
       "category": "furniture",
       "aliases": [
@@ -412,7 +412,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_pcljpnmwhxsi",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row A Seat 4",
       "category": "furniture",
       "aliases": [
@@ -439,7 +439,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_ctglvtasqkeb",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row A Seat 5",
       "category": "furniture",
       "aliases": [
@@ -466,7 +466,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_5a4hfzqrbpfh",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row A Seat 6",
       "category": "furniture",
       "aliases": [
@@ -493,7 +493,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_gdbio6fioveh",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row A Seat 7",
       "category": "furniture",
       "aliases": [
@@ -520,7 +520,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_5cepgmgtov3e",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row A Seat 8",
       "category": "furniture",
       "aliases": [
@@ -547,7 +547,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_pmkdijayrsa5",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row A Seat 9",
       "category": "furniture",
       "aliases": [
@@ -574,7 +574,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_saiff43xmlna",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row A Seat 10",
       "category": "furniture",
       "aliases": [
@@ -601,7 +601,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_ula2lulci7v7",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row A Seat 11",
       "category": "furniture",
       "aliases": [
@@ -628,7 +628,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_h45whx3v2m7a",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row A Seat 12",
       "category": "furniture",
       "aliases": [
@@ -655,7 +655,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_bll7lglp34to",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row A",
       "category": "other",
       "aliases": [
@@ -681,7 +681,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_k5ldjmovt55q",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row B Seat 1",
       "category": "furniture",
       "aliases": [
@@ -708,7 +708,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_jyckx5kznnmp",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row B Seat 2",
       "category": "furniture",
       "aliases": [
@@ -735,7 +735,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_xufeww5dcfjl",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row B Seat 3",
       "category": "furniture",
       "aliases": [
@@ -762,7 +762,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_knswpiggoo7j",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row B Seat 4",
       "category": "furniture",
       "aliases": [
@@ -789,7 +789,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_xukqyoczrtkq",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row B Seat 5",
       "category": "furniture",
       "aliases": [
@@ -816,7 +816,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_itk4l7ts42hl",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row B Seat 6",
       "category": "furniture",
       "aliases": [
@@ -843,7 +843,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_cjp4kkbtuelk",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row B Seat 7",
       "category": "furniture",
       "aliases": [
@@ -870,7 +870,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_pmo7zz2q4p7o",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row B Seat 8",
       "category": "furniture",
       "aliases": [
@@ -897,7 +897,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_u3etiwqpdalt",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row B Seat 9",
       "category": "furniture",
       "aliases": [
@@ -924,7 +924,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_tsk2drgqyhs2",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row B Seat 10",
       "category": "furniture",
       "aliases": [
@@ -951,7 +951,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_2h3ahrv6adl2",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row B Seat 11",
       "category": "furniture",
       "aliases": [
@@ -978,7 +978,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_h4iqavmjaqv7",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row B Seat 12",
       "category": "furniture",
       "aliases": [
@@ -1005,7 +1005,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_vlqnlx6xxze2",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row B",
       "category": "other",
       "aliases": [
@@ -1031,7 +1031,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_4c3szodrkofj",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row C Seat 1",
       "category": "furniture",
       "aliases": [
@@ -1058,7 +1058,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_lmyr3dk2iaba",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row C Seat 2",
       "category": "furniture",
       "aliases": [
@@ -1085,7 +1085,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_xx2degkhz3ys",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row C Seat 3",
       "category": "furniture",
       "aliases": [
@@ -1112,7 +1112,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_dhcgb7gnkq6g",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row C Seat 4",
       "category": "furniture",
       "aliases": [
@@ -1139,7 +1139,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_lyhlziy4n3u5",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row C Seat 5",
       "category": "furniture",
       "aliases": [
@@ -1166,7 +1166,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_o44ue33n5wr5",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row C Seat 6",
       "category": "furniture",
       "aliases": [
@@ -1193,7 +1193,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_bzkvj4f4likm",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row C Seat 7",
       "category": "furniture",
       "aliases": [
@@ -1220,7 +1220,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_cask3jl5euau",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row C Seat 8",
       "category": "furniture",
       "aliases": [
@@ -1247,7 +1247,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_7ee6iwhqgyem",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row C Seat 9",
       "category": "furniture",
       "aliases": [
@@ -1274,7 +1274,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_qn2chey3vfiq",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row C Seat 10",
       "category": "furniture",
       "aliases": [
@@ -1301,7 +1301,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_sahpjyh6oqsv",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row C Seat 11",
       "category": "furniture",
       "aliases": [
@@ -1328,7 +1328,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_bwk2czvibqaj",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row C Seat 12",
       "category": "furniture",
       "aliases": [
@@ -1355,7 +1355,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_ubwqvu25kele",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row C",
       "category": "other",
       "aliases": [
@@ -1381,7 +1381,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_pvruzrdu5nin",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row D Seat 1",
       "category": "furniture",
       "aliases": [
@@ -1408,7 +1408,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_tcxd7pn7gn75",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row D Seat 2",
       "category": "furniture",
       "aliases": [
@@ -1435,7 +1435,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_mrvgnmulhd6p",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row D Seat 3",
       "category": "furniture",
       "aliases": [
@@ -1462,7 +1462,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_mjmlo2wxpdx4",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row D Seat 4",
       "category": "furniture",
       "aliases": [
@@ -1489,7 +1489,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_efsa2glsjgf6",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row D Seat 5",
       "category": "furniture",
       "aliases": [
@@ -1516,7 +1516,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_kagaqce3kmrw",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row D Seat 6",
       "category": "furniture",
       "aliases": [
@@ -1543,7 +1543,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_s33czu43nzxz",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row D Seat 7",
       "category": "furniture",
       "aliases": [
@@ -1570,7 +1570,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_2urzq3ukmcxa",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row D Seat 8",
       "category": "furniture",
       "aliases": [
@@ -1597,7 +1597,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_qz4ymfyhmg6e",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row D Seat 9",
       "category": "furniture",
       "aliases": [
@@ -1624,7 +1624,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_xesxpqos7z4v",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row D Seat 10",
       "category": "furniture",
       "aliases": [
@@ -1651,7 +1651,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_32kfmjpvjodd",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row D Seat 11",
       "category": "furniture",
       "aliases": [
@@ -1678,7 +1678,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_is3ruwz5jsfd",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row D Seat 12",
       "category": "furniture",
       "aliases": [
@@ -1705,7 +1705,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_jxfcaseogxoe",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row D",
       "category": "other",
       "aliases": [
@@ -1731,7 +1731,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_oe7bnb6pga5d",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row E Seat 1",
       "category": "furniture",
       "aliases": [
@@ -1758,7 +1758,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_txwand7dycne",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row E Seat 2",
       "category": "furniture",
       "aliases": [
@@ -1785,7 +1785,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_xb4a7bt5upj5",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row E Seat 3",
       "category": "furniture",
       "aliases": [
@@ -1812,7 +1812,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_2onvbxb3pxjj",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row E Seat 4",
       "category": "furniture",
       "aliases": [
@@ -1839,7 +1839,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_ewo7y73672rb",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row E Seat 5",
       "category": "furniture",
       "aliases": [
@@ -1866,7 +1866,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_damgmhy4okmo",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row E Seat 6",
       "category": "furniture",
       "aliases": [
@@ -1893,7 +1893,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_m34up2pjlwqw",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row E Seat 7",
       "category": "furniture",
       "aliases": [
@@ -1920,7 +1920,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_u4yj4wpiifbc",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row E Seat 8",
       "category": "furniture",
       "aliases": [
@@ -1947,7 +1947,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_xllvlwdyelep",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row E Seat 9",
       "category": "furniture",
       "aliases": [
@@ -1974,7 +1974,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_krrvqakash24",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row E Seat 10",
       "category": "furniture",
       "aliases": [
@@ -2001,7 +2001,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_uwbhfepdoie7",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row E Seat 11",
       "category": "furniture",
       "aliases": [
@@ -2028,7 +2028,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_2dn6ilfzowmz",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row E Seat 12",
       "category": "furniture",
       "aliases": [
@@ -2055,7 +2055,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_lcbfmf2t2ian",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row E",
       "category": "other",
       "aliases": [
@@ -2081,7 +2081,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_d2csgty4dvry",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row F Seat 1",
       "category": "furniture",
       "aliases": [
@@ -2108,7 +2108,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_lwkkgkun67tz",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row F Seat 2",
       "category": "furniture",
       "aliases": [
@@ -2135,7 +2135,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_c5nkn5mcow7d",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row F Seat 3",
       "category": "furniture",
       "aliases": [
@@ -2162,7 +2162,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_rqm7m23pyui3",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row F Seat 4",
       "category": "furniture",
       "aliases": [
@@ -2189,7 +2189,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_pmfyetnegik7",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row F Seat 5",
       "category": "furniture",
       "aliases": [
@@ -2216,7 +2216,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_kbv33n74dsqz",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row F Seat 6",
       "category": "furniture",
       "aliases": [
@@ -2243,7 +2243,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_djrqnayrirhq",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row F Seat 7",
       "category": "furniture",
       "aliases": [
@@ -2270,7 +2270,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_jzrgide7nmzq",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row F Seat 8",
       "category": "furniture",
       "aliases": [
@@ -2297,7 +2297,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_6amsoyozj4rn",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row F Seat 9",
       "category": "furniture",
       "aliases": [
@@ -2324,7 +2324,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_xcambgsnwibc",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row F Seat 10",
       "category": "furniture",
       "aliases": [
@@ -2351,7 +2351,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_nldfml2w6erh",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row F Seat 11",
       "category": "furniture",
       "aliases": [
@@ -2378,7 +2378,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_lkcvjnjqfowi",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row F Seat 12",
       "category": "furniture",
       "aliases": [
@@ -2405,7 +2405,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_yw5lnqlyjpw6",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row F",
       "category": "other",
       "aliases": [
@@ -2431,7 +2431,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_owngn7xbmoyl",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row G Seat 1",
       "category": "furniture",
       "aliases": [
@@ -2458,7 +2458,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_aotgmqm6uacg",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row G Seat 2",
       "category": "furniture",
       "aliases": [
@@ -2485,7 +2485,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_ihbultltvwda",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row G Seat 3",
       "category": "furniture",
       "aliases": [
@@ -2512,7 +2512,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_xmy75ys35gzk",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row G Seat 4",
       "category": "furniture",
       "aliases": [
@@ -2539,7 +2539,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_bzipuxmuwrus",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row G Seat 5",
       "category": "furniture",
       "aliases": [
@@ -2566,7 +2566,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_uozqyiiduoos",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row G Seat 6",
       "category": "furniture",
       "aliases": [
@@ -2593,7 +2593,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_dt7b53gnfl3d",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row G Seat 7",
       "category": "furniture",
       "aliases": [
@@ -2620,7 +2620,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_7yr74m6v7mn7",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row G Seat 8",
       "category": "furniture",
       "aliases": [
@@ -2647,7 +2647,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_dl7r46t3yo2w",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row G Seat 9",
       "category": "furniture",
       "aliases": [
@@ -2674,7 +2674,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_ve7hlmlofnjb",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row G Seat 10",
       "category": "furniture",
       "aliases": [
@@ -2701,7 +2701,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_4fvfuc6eheao",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row G Seat 11",
       "category": "furniture",
       "aliases": [
@@ -2728,7 +2728,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_6caa2ox3gxyu",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row G Seat 12",
       "category": "furniture",
       "aliases": [
@@ -2755,7 +2755,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_nvqpvi25k3yy",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row G",
       "category": "other",
       "aliases": [
@@ -2781,7 +2781,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_53xqnguq6dff",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row H Seat 1",
       "category": "furniture",
       "aliases": [
@@ -2808,7 +2808,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_jgwpnbfkwrwt",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row H Seat 2",
       "category": "furniture",
       "aliases": [
@@ -2835,7 +2835,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_cspq5z4lphgj",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row H Seat 3",
       "category": "furniture",
       "aliases": [
@@ -2862,7 +2862,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_kdjjxccxvsp6",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row H Seat 4",
       "category": "furniture",
       "aliases": [
@@ -2889,7 +2889,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_bq5upe7ruwcs",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row H Seat 5",
       "category": "furniture",
       "aliases": [
@@ -2916,7 +2916,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_qyjhrykpu4r2",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row H Seat 6",
       "category": "furniture",
       "aliases": [
@@ -2943,7 +2943,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_h2ewhn43u67k",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row H Seat 7",
       "category": "furniture",
       "aliases": [
@@ -2970,7 +2970,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_hahlvpqycsas",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row H Seat 8",
       "category": "furniture",
       "aliases": [
@@ -2997,7 +2997,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_6ai55qf2zak6",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row H Seat 9",
       "category": "furniture",
       "aliases": [
@@ -3024,7 +3024,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_vxhuah5pfkz6",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row H",
       "category": "other",
       "aliases": [
@@ -3050,7 +3050,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_jrm2biothqzo",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row I Seat 1",
       "category": "furniture",
       "aliases": [
@@ -3077,7 +3077,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_f2kzeh5stdu6",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row I Seat 2",
       "category": "furniture",
       "aliases": [
@@ -3104,7 +3104,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_ff5kiyxykwrj",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row I Seat 3",
       "category": "furniture",
       "aliases": [
@@ -3131,7 +3131,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_4ix6gnpxe4jc",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row I Seat 4",
       "category": "furniture",
       "aliases": [
@@ -3158,7 +3158,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_ctbbm5vduc5s",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row I Seat 5",
       "category": "furniture",
       "aliases": [
@@ -3185,7 +3185,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_3tk3sxod734f",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row I Seat 6",
       "category": "furniture",
       "aliases": [
@@ -3212,7 +3212,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_w27de3l7cp5z",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row I Seat 7",
       "category": "furniture",
       "aliases": [
@@ -3239,7 +3239,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_zn7lqol77cpb",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row I Seat 8",
       "category": "furniture",
       "aliases": [
@@ -3266,7 +3266,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_ztlbq7eoddjm",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row I Seat 9",
       "category": "furniture",
       "aliases": [
@@ -3293,7 +3293,7 @@
     {
       "schema_version": 1,
       "poi_id": "poi_lbwaxntfohgb",
-      "scene_id": "scn_hallv7plain0",
+      "scene_id": "scn_hallsevplain",
       "name": "Row I",
       "category": "other",
       "aliases": [
